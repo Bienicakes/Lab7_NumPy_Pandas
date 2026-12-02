@@ -1,0 +1,15 @@
+SECOM STATISTICAL ROBUSTNESS AND SENSITIVITY REPORT
+===================================================
+Student: Plamenio (TUPM-26-1154)
+Random Seed: 261154
+Bootstrap Repetitions: 240
+Selected Features: Feature_102, Feature_161, Feature_290, Feature_209, Feature_543
+Largest Change in Mean Difference: Feature_161 (9.9528)
+Features with Changed Difference Sign: 0
+Features with Changed Ranking: 0
+Reproducibility Verified: True
+
+Interpretation:
+Comparing available-case analysis against full-dataset median imputation evaluates whether
+missing-value handling alters group mean differences, bootstrap 95% confidence intervals,
+or relative feature rankings before drawing engineering conclusions.

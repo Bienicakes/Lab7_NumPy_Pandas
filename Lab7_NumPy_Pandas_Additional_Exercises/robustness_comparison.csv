@@ -1,0 +1,6 @@
+Feature,Avail_Mean_Diff,Avail_Boot_Mean,Avail_CI_Low,Avail_CI_High,Imputed_Mean_Diff,Imputed_Boot_Mean,Imputed_CI_Low,Imputed_CI_High,Abs_Diff_Change,Sign_Changed,Avail_Rank,Imputed_Rank,Rank_Changed
+Feature_102,-0.0109,-0.0112,-0.0262,0.0047,-0.0109,-0.0112,-0.0238,0.0033,0.0,False,4,4,False
+Feature_161,-334.9536,-308.6392,-897.7678,480.8813,-344.9064,-313.3057,-1018.1202,446.4417,9.9528,False,1,1,False
+Feature_290,-0.0155,-0.0161,-0.0342,-0.0012,-0.0155,-0.0161,-0.035,-0.0022,0.0,False,3,3,False
+Feature_209,-0.0317,-0.0289,-0.095,0.0,-0.0315,-0.0317,-0.1262,0.0,0.0001,False,2,2,False
+Feature_543,-0.0003,-0.0003,-0.0005,-0.0001,-0.0003,-0.0003,-0.0005,-0.0001,0.0,False,5,5,False
